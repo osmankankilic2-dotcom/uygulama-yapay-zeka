@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Aslan AI Asistan</string>
+    <string name="accessibility_service_label">Aslan AI Asistan</string>
+    <string name="accessibility_service_description">Aslan AI Asistan, verdiğiniz komutları uygulamak için ekran içeriğini okur, dokunma/kaydırma/yazma işlemlerini gerçekleştirir ve donanım tuşu kısayollarıyla asistanı başlatıp durdurmanızı sağlar. Şifre alanları asla okunmaz.</string>
+    <string name="fgs_channel_name">Aslan Asistan Oturumu</string>
+    <string name="fgs_channel_description">Asistan çalışırken bildirim üzerinden izleme, duraklatma ve durdurma denetimleri sunar.</string>
+    <string name="fgs_action_listen">Dinle</string>
+    <string name="fgs_action_pause">Duraklat</string>
+    <string name="fgs_action_resume">Devam Et</string>
+    <string name="fgs_action_stop">Durdur</string>
+    <string name="shortcut_listen_short">Dinle</string>
+    <string name="shortcut_listen_long">Aslan AI Dinlemeyi Başlat</string>
+    <string name="tile_label">Aslan AI</string>
+    <string name="notification_listener_label">Aslan AI Bildirim ve Mesaj Okuyucu</string>
+</resources>

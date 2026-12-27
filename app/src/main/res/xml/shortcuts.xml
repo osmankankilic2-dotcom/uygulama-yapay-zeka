@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="start_listening"
+        android:enabled="true"
+        android:icon="@drawable/ic_notification"
+        android:shortcutShortLabel="@string/shortcut_listen_short"
+        android:shortcutLongLabel="@string/shortcut_listen_long">
+        <intent
+            android:action="com.aslan.assistant.action.SHORTCUT_START"
+            android:targetPackage="com.aslan.assistant"
+            android:targetClass="com.aslan.assistant.trigger.AssistActivity" />
+    </shortcut>
+</shortcuts>
